@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Estructura y función del ADN",
+    "description": "Guía interactiva sobre la doble hélice, replicación y transcripción genética. Incluye diagramas animados.",
+    "type": "articulo",
+    "subject": "ciencias",
+    "difficulty": "intermedio",
+    "url": "https://es.khanacademy.org/science/biology/dna-as-the-genetic-material",
+    "apa": "Khan Academy. (s.f.). ADN como material genético. https://es.khanacademy.org/science/biology/dna-as-the-genetic-material"
+  },
+  {
+    "id": 2,
+    "title": "Tabla periódica interactiva",
+    "description": "Explora los elementos químicos con propiedades, usos y configuraciones electrónicas.",
+    "type": "interactivo",
+    "subject": "ciencias",
+    "difficulty": "basico",
+    "url": "https://ptable.com/?lang=es",
+    "apa": "PTable. (s.f.). Tabla periódica interactiva. https://ptable.com/?lang=es"
+  },
+  {
+    "id": 3,
+    "title": "Fotosíntesis explicada paso a paso",
+    "description": "Video animado que muestra cómo las plantas convierten la luz solar en energía química.",
+    "type": "video",
+    "subject": "ciencias",
+    "difficulty": "basico",
+    "url": "https://www.youtube.com/watch?v=eo5XGJN4HvE",
+    "apa": "National Geographic. (2020). Fotosíntesis: cómo las plantas fabrican su alimento [Video]. YouTube. https://youtu.be/eo5XGJN4HvE"
+  },
+  {
+    "id": 4,
+    "title": "Matemáticas: Álgebra desde cero",
+    "description": "Curso completo de álgebra básica: ecuaciones lineales, cuadráticas, factorización y más.",
+    "type": "curso",
+    "subject": "matematicas",
+    "difficulty": "basico",
+    "url": "https://es.khanacademy.org/math/algebra",
+    "apa": "Khan Academy. (s.f.). Álgebra. https://es.khanacademy.org/math/algebra"
+  },
+  {
+    "id": 5,
+    "title": "Cálculo diferencial: Derivadas",
+    "description": "Introducción a las derivadas con ejercicios resueltos paso a paso y gráficas interactivas.",
+    "type": "articulo",
+    "subject": "matematicas",
+    "difficulty": "avanzado",
+    "url": "https://es.khanacademy.org/math/differential-calculus",
+    "apa": "Khan Academy. (s.f.). Cálculo diferencial. https://es.khanacademy.org/math/differential-calculus"
+  },
+  {
+    "id": 6,
+    "title": "Estadística descriptiva para estudiantes",
+    "description": "Aprende a calcular media, mediana, moda, desviación estándar y a interpretar gráficos.",
+    "type": "video",
+    "subject": "matematicas",
+    "difficulty": "intermedio",
+    "url": "https://www.youtube.com/playlist?list=PL9SnRnlzoyX1WMuyGz4K3E59wV4i1c7b",
+    "apa": "MateFacil. (2021). Estadística descriptiva [Lista de reproducción]. YouTube. https://youtube.com/playlist?list=PL9SnRnlzoyX1WMuyGz4K3E5"
+  },
+  {
+    "id": 7,
+    "title": "La Revolución Mexicana: causas y consecuencias",
+    "description": "Análisis completo de la Revolución Mexicana con línea del tiempo, personajes clave y documentos históricos.",
+    "type": "articulo",
+    "subject": "historia",
+    "difficulty": "intermedio",
+    "url": "https://www.britannica.com/event/Mexican-Revolution",
+    "apa": "Encyclopaedia Britannica. (2023). Mexican Revolution. https://www.britannica.com/event/Mexican-Revolution"
+  },
+  {
+    "id": 8,
+    "title": "La Segunda Guerra Mundial en mapas",
+    "description": "Visualización interactiva de las batallas, alianzas y movimientos estratégicos de la Segunda Guerra Mundial.",
+    "type": "interactivo",
+    "subject": "historia",
+    "difficulty": "basico",
+    "url": "https://www.the-map-as-history.com/World-War-II",
+    "apa": "The Map as History. (s.f.). La Segunda Guerra Mundial. https://www.the-map-as-history.com/World-War-II"
+  },
+  {
+    "id": 9,
+    "title": "El Renacimiento: arte, ciencia y cultura",
+    "description": "Documental sobre el período renacentista, sus principales exponentes y su impacto en la sociedad moderna.",
+    "type": "video",
+    "subject": "historia",
+    "difficulty": "intermedio",
+    "url": "https://www.youtube.com/watch?v=fC1MfV3lGgc",
+    "apa": "DW Documental. (2022). El Renacimiento: el nacimiento de la modernidad [Video]. YouTube. https://youtu.be/fC1MfV3lGgc"
+  },
+  {
+    "id": 10,
+    "title": "Análisis literario: Cien años de soledad",
+    "description": "Guía de lectura y análisis de la obra de Gabriel García Márquez con resúmenes por capítulos y contexto histórico.",
+    "type": "articulo",
+    "subject": "lenguaje",
+    "difficulty": "avanzado",
+    "url": "https://www.literatura.us/garcia/cien.html",
+    "apa": "García Márquez, G. (1967). Cien años de soledad. Editorial Sudamericana."
+  },
+  {
+    "id": 11,
+    "title": "Técnicas de redacción académica",
+    "description": "Guía práctica para escribir ensayos, reportes y trabajos de investigación con estructura formal.",
+    "type": "guia",
+    "subject": "lenguaje",
+    "difficulty": "intermedio",
+    "url": "https://www.rae.es/recursos/redaccion",
+    "apa": "Real Academia Española. (s.f.). Claves de la redacción. https://www.rae.es/recursos/redaccion"
+  },
+  {
+    "id": 12,
+    "title": "Figuras retóricas con ejemplos",
+    "description": "Catálogo interactivo de metáforas, símiles, hipérboles y otras figuras literarias con ejemplos de la literatura.",
+    "type": "interactivo",
+    "subject": "lenguaje",
+    "difficulty": "basico",
+    "url": "https://www.literatura.us/retorica/",
+    "apa": "Literatura.us. (s.f.). Figuras retóricas. https://www.literatura.us/retorica/"
+  },
+  {
+    "id": 13,
+    "title": "Ecuaciones cuadráticas: fórmula general",
+    "description": "Video tutorial que explica paso a paso cómo resolver ecuaciones de segundo grado usando la fórmula general.",
+    "type": "video",
+    "subject": "matematicas",
+    "difficulty": "intermedio",
+    "url": "https://www.youtube.com/watch?v=Lj38uHO3vSo",
+    "apa": "Matemáticas Profe Alex. (2019). Ecuaciones cuadráticas: fórmula general [Video]. YouTube. https://youtu.be/Lj38uHO3vSo"
+  },
+  {
+    "id": 14,
+    "title": "Cambio climático: evidencia científica",
+    "description": "Recopilación de datos, gráficos y estudios sobre el calentamiento global y sus efectos en el planeta.",
+    "type": "articulo",
+    "subject": "ciencias",
+    "difficulty": "intermedio",
+    "url": "https://climate.nasa.gov/evidencia/",
+    "apa": "NASA. (s.f.). Evidencia del cambio climático. https://climate.nasa.gov/evidencia/"
+  },
+  {
+    "id": 15,
+    "title": "Las revoluciones industriales",
+    "description": "Línea del tiempo interactiva que muestra la evolución tecnológica desde 1760 hasta la era digital.",
+    "type": "interactivo",
+    "subject": "historia",
+    "difficulty": "basico",
+    "url": "https://www.britannica.com/event/Industrial-Revolution",
+    "apa": "Encyclopaedia Britannica. (2023). Industrial Revolution. https://www.britannica.com/event/Industrial-Revolution"
+  }
+]

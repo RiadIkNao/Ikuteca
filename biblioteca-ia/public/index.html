@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca de IA para apoyo académico - Plataforma educativa inteligente para estudiantes">
+  <meta name="theme-color" content="#1565C0">
+  <title>Biblioteca IA - Apoyo Académico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER / NAVEGACIÓN
+       ========================================== -->
+  <header class="header" role="banner">
+    <div class="container">
+      <div class="logo" id="logoLink" role="button" tabindex="0" aria-label="Ir al inicio">
+        <span class="logo-icon">📚</span>
+        <span>Biblioteca IA</span>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Navegación principal">
+        <button class="nav-btn active" data-section="inicio" aria-label="Inicio">
+          🏠 <span class="nav-label">Inicio</span>
+        </button>
+        <button class="nav-btn" data-section="biblioteca" aria-label="Biblioteca de recursos">
+          📖 <span class="nav-label">Biblioteca</span>
+        </button>
+        <button class="nav-btn" data-section="perfil" aria-label="Mi perfil">
+          👤 <span class="nav-label">Perfil</span>
+        </button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar modo claro/oscuro" title="Cambiar tema">
+          🌙
+        </button>
+        <button class="user-btn" id="userBtn" aria-label="Iniciar sesión o ver perfil">
+          🔑 Entrar
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MAIN CONTENT
+       ========================================== -->
+  <main class="main" role="main">
+
+    <!-- ========== SECCIÓN INICIO ========== -->
+    <section id="section-inicio" class="section active" aria-label="Página de inicio">
+      <div class="hero">
+        <h1>Tu <span>Biblioteca con IA</span> para el éxito académico</h1>
+        <p>Pregunta cualquier tema, explora recursos educativos y potencia tu aprendizaje con inteligencia artificial.</p>
+
+        <!-- Búsqueda principal -->
+        <div class="search-container">
+          <form id="searchForm" class="search-box" role="search" aria-label="Búsqueda académica">
+            <label for="searchInput" class="sr-only">Escribe tu pregunta o tema de investigación</label>
+            <input
+              type="text"
+              id="searchInput"
+              class="search-input"
+              placeholder="Ej: ¿Cómo funciona la fotosíntesis?"
+              autocomplete="off"
+              aria-describedby="searchExamples"
+            >
+            <button type="submit" class="search-btn" id="searchBtn">
+              🔍 Búsqueda inteligente
+            </button>
+          </form>
+
+          <div id="searchExamples" class="search-examples">
+            <button class="example-chip" type="button">¿Qué es el ADN?</button>
+            <button class="example-chip" type="button">Ecuaciones cuadráticas</button>
+            <button class="example-chip" type="button">Causas de la Primera Guerra Mundial</button>
+            <button class="example-chip" type="button">Figuras retóricas</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjetas de características -->
+      <div class="container">
+        <div class="features">
+          <article class="feature-card">
+            <div class="feature-icon">🤖</div>
+            <h3>IA Educativa</h3>
+            <p>Haz preguntas y recibe respuestas claras con explicaciones, fuentes confiables y referencias APA.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>Biblioteca de Recursos</h3>
+            <p>Accede a materiales organizados por materia: artículos, videos, guías y cursos interactivos.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Recomendaciones</h3>
+            <p>Recibe sugerencias personalizadas según tus búsquedas y materias de interés.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">📝</div>
+            <h3>Referencias APA</h3>
+            <p>Todas las fuentes incluyen citas en formato APA para que puedas usarlas en tus trabajos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECCIÓN BIBLIOTECA ========== -->
+    <section id="section-biblioteca" class="section" aria-label="Biblioteca de recursos">
+      <div class="container">
+        <div class="biblioteca-header">
+          <h2>📖 Biblioteca de Recursos</h2>
+          <p>Explora materiales educativos organizados por materia y nivel de dificultad.</p>
+        </div>
+
+        <!-- Filtros -->
+        <div class="filters" role="group" aria-label="Filtros de recursos">
+          <div class="filter-group">
+            <label for="filterSubject">Materia:</label>
+            <select id="filterSubject" class="filter-select">
+              <option value="todas">Todas las materias</option>
+              <option value="ciencias">Ciencias</option>
+              <option value="matematicas">Matemáticas</option>
+              <option value="historia">Historia</option>
+              <option value="lenguaje">Lenguaje</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filterDifficulty">Dificultad:</label>
+            <select id="filterDifficulty" class="filter-select">
+              <option value="todas">Todos los niveles</option>
+              <option value="basico">Básico</option>
+              <option value="intermedio">Intermedio</option>
+              <option value="avanzado">Avanzado</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filterType">Tipo:</label>
+            <select id="filterType" class="filter-select">
+              <option value="todos">Todos los tipos</option>
+              <option value="articulo">Artículo</option>
+              <option value="video">Video</option>
+              <option value="interactivo">Interactivo</option>
+              <option value="curso">Curso</option>
+              <option value="guia">Guía</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Grid de recursos -->
+        <div id="resourcesGrid" class="resources-grid" role="list" aria-label="Lista de recursos educativos">
+          <!-- Se carga dinámicamente con JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECCIÓN PERFIL ========== -->
+    <section id="section-perfil" class="section" aria-label="Perfil de usuario">
+      <div class="container">
+        <div class="profile-container">
+
+          <!-- Vista no logueado -->
+          <div id="authView">
+            <div class="profile-header">
+              <div class="profile-avatar">👤</div>
+              <h2>Bienvenido a tu perfil</h2>
+              <p>Regístrate o inicia sesión para guardar tu historial y favoritos.</p>
+            </div>
+
+            <div class="auth-grid">
+              <!-- Formulario de inicio de sesión -->
+              <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--border-radius); padding: 24px;">
+                <h3 style="margin-bottom: 16px; font-size: var(--font-size-lg);">Iniciar Sesión</h3>
+                <form id="loginForm">
+                  <div class="form-group">
+                    <label for="loginEmail">Correo electrónico</label>
+                    <input type="email" id="loginEmail" class="form-input" placeholder="tu@correo.com" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="loginPassword">Contraseña</label>
+                    <input type="password" id="loginPassword" class="form-input" placeholder="••••••" required minlength="6">
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-block">🔑 Iniciar Sesión</button>
+                </form>
+              </div>
+
+              <!-- Formulario de registro -->
+              <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--border-radius); padding: 24px;">
+                <h3 style="margin-bottom: 16px; font-size: var(--font-size-lg);">Crear Cuenta</h3>
+                <form id="registerForm">
+                  <div class="form-group">
+                    <label for="registerName">Nombre completo</label>
+                    <input type="text" id="registerName" class="form-input" placeholder="Tu nombre" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="registerEmail">Correo electrónico</label>
+                    <input type="email" id="registerEmail" class="form-input" placeholder="tu@correo.com" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="registerPassword">Contraseña (mín. 6 caracteres)</label>
+                    <input type="password" id="registerPassword" class="form-input" placeholder="••••••" required minlength="6">
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-block">✨ Crear Cuenta</button>
+                </form>
+                <p class="legal-notice">
+                  Al registrarte, aceptas que tu información se almacene de forma segura para personalizar tu experiencia.
+                  No compartimos tus datos con terceros. Puedes eliminar tu cuenta en cualquier momento.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vista logueado -->
+          <div id="profileView" style="display: none;">
+            <div class="profile-header">
+              <div class="profile-avatar" id="profileAvatar">U</div>
+              <h2 id="profileName">Usuario</h2>
+              <p id="profileEmail">correo@ejemplo.com</p>
+            </div>
+
+            <!-- Pestañas del perfil -->
+            <div class="profile-tabs" role="tablist">
+              <button class="profile-tab active" data-tab="historial" role="tab">📋 Historial</button>
+              <button class="profile-tab" data-tab="favoritos" role="tab">⭐ Favoritos</button>
+              <button class="profile-tab" data-tab="recomendaciones" role="tab">🎯 Recomendaciones</button>
+            </div>
+
+            <!-- Contenido: Historial -->
+            <div class="profile-tab-content active" id="tab-historial" role="tabpanel">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                <h3 style="font-size: var(--font-size-lg);">Búsquedas recientes</h3>
+                <button class="btn btn-danger" id="clearHistoryBtn" style="padding: 6px 12px; font-size: 0.8rem;">
+                  🗑️ Limpiar
+                </button>
+              </div>
+              <ul id="historyList" class="history-list" aria-label="Historial de búsquedas">
+                <!-- Se carga con JS -->
+              </ul>
+            </div>
+
+            <!-- Contenido: Favoritos -->
+            <div class="profile-tab-content" id="tab-favoritos" role="tabpanel">
+              <h3 style="font-size: var(--font-size-lg); margin-bottom: 16px;">⭐ Recursos guardados</h3>
+              <div id="favoritesGrid" class="resources-grid">
+                <!-- Se carga con JS -->
+              </div>
+            </div>
+
+            <!-- Contenido: Recomendaciones -->
+            <div class="profile-tab-content" id="tab-recomendaciones" role="tabpanel">
+              <h3 style="font-size: var(--font-size-lg); margin-bottom: 8px;">🎯 Recomendaciones para ti</h3>
+              <p style="color: var(--text-secondary); font-size: var(--font-size-sm); margin-bottom: 16px;">
+                Basadas en tus búsquedas y materias de interés.
+              </p>
+              <div id="recommendationsGrid" class="resources-grid">
+                <!-- Se carga con JS -->
+              </div>
+            </div>
+
+            <!-- Cerrar sesión -->
+            <div style="text-align: center; margin-top: 24px;">
+              <button class="btn btn-secondary" id="logoutBtn">🚪 Cerrar Sesión</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MODAL DE RESULTADOS DE IA
+       ========================================== -->
+  <div id="resultModal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Resultado de la búsqueda">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>🤖 Respuesta de la IA</h3>
+        <button class="modal-close" id="closeModal" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Contenido cargado dinámicamente -->
+        <div class="modal-loader" id="modalLoader">
+          <div class="loader-icon">🤔</div>
+          <p>La IA está pensando...</p>
+          <p style="font-size: 0.8rem; margin-top: 8px; color: var(--text-muted);">Esto puede tomar unos segundos</p>
+        </div>
+        <div id="modalResult" style="display: none;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       TOAST / NOTIFICACIONES
+       ========================================== -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>📚 Biblioteca IA</h4>
+        <p>Plataforma educativa con inteligencia artificial para estudiantes de 15 a 17 años. Potencia tu aprendizaje autónomo.</p>
+      </div>
+      <div class="footer-section">
+        <h4>🔗 Enlaces útiles</h4>
+        <ul>
+          <li><a href="https://es.khanacademy.org/" target="_blank" rel="noopener">Khan Academy</a></li>
+          <li><a href="https://www.rae.es/" target="_blank" rel="noopener">Real Academia Española</a></li>
+          <li><a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Académico</a></li>
+          <li><a href="https://www.britannica.com/" target="_blank" rel="noopener">Encyclopaedia Britannica</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>⚠️ Aviso importante</h4>
+        <p>La IA puede cometer errores. Siempre verifica la información con tus profesores o fuentes académicas confiables. Esta herramienta es un complemento educativo, no un sustituto del aprendizaje guiado.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Biblioteca de IA para Apoyo Académico. Proyecto educativo sin fines de lucro.</p>
+    </div>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
