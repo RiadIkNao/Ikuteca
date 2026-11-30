@@ -47,7 +47,7 @@ const PALABRAS_INAPROPIADAS = [
 // ============================================
 const DATA_DIR = path.join(__dirname, 'data');
 const USERS_FILE = path.join(DATA_DIR, 'users.json');
-const RESOURCES_FILE = path.join(__dirname, 'public', 'resources.json');
+const RESOURCES_FILE = path.join(__dirname, 'resources.json');
 
 // ============================================
 // FUNCIONES AUXILIARES
