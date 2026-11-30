@@ -601,14 +601,16 @@ app.get('*', (req, res) => {
 // ============================================
 // INICIALIZAR SERVIDOR
 // ============================================
-app.listen(PORT, () => {
+const PORT = process.env.PORT || 10000;
+
+app.listen(PORT, '0.0.0.0', () => {
   console.log('');
-  console.log('========================================');
+  console.log('==================================================');
   console.log('  📚 Biblioteca de IA para apoyo académico');
-  console.log('========================================');
-  console.log(`  🌐 Servidor: http://localhost:${PORT}`);
+  console.log('==================================================');
+  console.log(`  🌐 Servidor escuchando en el puerto: ${PORT}`); 
   console.log(`  🤖 IA: ${AI_API_KEY && AI_API_KEY !== 'tu_api_key_aqui' ? 'Configurada ✅' : 'No configurada ⚠️'}`);
   console.log(`  📁 Recursos: ${leerJSON(RESOURCES_FILE).length} disponibles`);
-  console.log('========================================');
+  console.log('==================================================');
   console.log('');
 });
